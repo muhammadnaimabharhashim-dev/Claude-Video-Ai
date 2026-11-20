@@ -1,0 +1,411 @@
+{
+ "file": "Video_Anak_dan_Telefon",
+ "title": [
+  "KISAH TELADAN",
+  "ANAK &",
+  "TELEFON"
+ ],
+ "cast": {
+  "ayah": "ayah",
+  "adam": "budak",
+  "mak": "isteri"
+ },
+ "lines": [
+  {
+   "shot": "s1",
+   "text": "Setiap petang, Adam hanya *menghadap telefon."
+  },
+  {
+   "shot": "s2",
+   "text": "Ayah panggil pun, dia tak *dengar."
+  },
+  {
+   "shot": "s2",
+   "spk": "ayah",
+   "text": "Adam, jom main bola dengan ayah!"
+  },
+  {
+   "shot": "s3",
+   "spk": "adam",
+   "text": "Sekejap, ayah. Adam nak *habiskan game ni."
+  },
+  {
+   "shot": "s4",
+   "text": "Ayah terdiam. Dia duduk di sebelah Adam, dan *menunggu."
+  },
+  {
+   "shot": "s5",
+   "text": "Hari berganti hari. Ayah makin jarang *bertanya."
+  },
+  {
+   "shot": "s6",
+   "text": "Satu malam, Adam nampak ayah duduk *seorang diri."
+  },
+  {
+   "shot": "s7",
+   "spk": "adam",
+   "text": "Ayah... esok kita main bola, nak?"
+  },
+  {
+   "shot": "s7",
+   "spk": "ayah",
+   "text": "*Boleh, sayang!"
+  },
+  {
+   "shot": "s8",
+   "text": "Esoknya, Adam tinggalkan telefon, dan ketawa *bersama ayah."
+  },
+  {
+   "shot": "s9",
+   "text": "Masa bersama keluarga tak boleh diganti dengan *skrin."
+  },
+  {
+   "shot": "s9",
+   "text": "Letak telefon, peluk orang yang kita *sayang."
+  }
+ ],
+ "shots": {
+  "s1": {
+   "look": "indoor_day",
+   "cam": {
+    "type": "free",
+    "eye": [
+     298.0,
+     -3.5,
+     1.9
+    ],
+    "eye2": [
+     298.0,
+     -2.6,
+     1.7
+    ],
+    "tgt": [
+     298.0,
+     2.0,
+     0.9
+    ],
+    "fov": 46
+   },
+   "actors": [
+    {
+     "id": "adam",
+     "at": "rumah_sofa2",
+     "do": [
+      "sit",
+      "phone"
+     ],
+     "mood": "happy"
+    }
+   ]
+  },
+  "s2": {
+   "look": "indoor_day",
+   "cams": [
+    {
+     "type": "wide",
+     "preset": "rumah"
+    },
+    {
+     "type": "med",
+     "who": "ayah"
+    }
+   ],
+   "actors": [
+    {
+     "id": "adam",
+     "at": "rumah_sofa2",
+     "do": [
+      "sit",
+      "phone"
+     ],
+     "mood": "happy"
+    },
+    {
+     "id": "ayah",
+     "at": "rumah_pintu",
+     "walk": {
+      "to": "rumah_tengah",
+      "off": [
+       0.3,
+       -0.3
+      ],
+      "t0": 0.0,
+      "t1": 0.45
+     },
+     "then": {
+      "at": 0.5,
+      "do": [
+       "wave"
+      ],
+      "mood": "happy",
+      "face": "adam"
+     }
+    }
+   ]
+  },
+  "s3": {
+   "look": "indoor_day",
+   "cam": {
+    "type": "cu",
+    "who": "adam",
+    "side": -1
+   },
+   "actors": [
+    {
+     "id": "adam",
+     "at": "rumah_sofa2",
+     "do": [
+      "sit",
+      "phone"
+     ],
+     "mood": "neutral"
+    },
+    {
+     "id": "ayah",
+     "at": "rumah_tengah",
+     "off": [
+      0.3,
+      -0.3
+     ],
+     "face": "adam"
+    }
+   ]
+  },
+  "s4": {
+   "look": "indoor_day",
+   "cam": {
+    "type": "two",
+    "a": "ayah",
+    "b": "adam"
+   },
+   "actors": [
+    {
+     "id": "adam",
+     "at": "rumah_sofa2",
+     "do": [
+      "sit",
+      "phone"
+     ]
+    },
+    {
+     "id": "ayah",
+     "at": "rumah_tengah",
+     "off": [
+      0.3,
+      -0.3
+     ],
+     "mood": "sad",
+     "walk": {
+      "to": "rumah_sofa1",
+      "off": [
+       0,
+       -0.35
+      ],
+      "t0": 0.05,
+      "t1": 0.4
+     },
+     "then": {
+      "at": 0.45,
+      "do": [
+       "sit"
+      ],
+      "mood": "sad",
+      "face": 0
+     }
+    }
+   ]
+  },
+  "s5": {
+   "look": "indoor_night",
+   "fx": {
+    "tv": true
+   },
+   "cam": {
+    "type": "med",
+    "who": "ayah",
+    "side": 1
+   },
+   "actors": [
+    {
+     "id": "ayah",
+     "at": "rumah_meja3",
+     "do": [
+      "sit",
+      "lookdown"
+     ],
+     "mood": "sad",
+     "face": 0
+    }
+   ]
+  },
+  "s6": {
+   "look": "indoor_night",
+   "cam": {
+    "type": "ots",
+    "from": "adam",
+    "to": "ayah"
+   },
+   "actors": [
+    {
+     "id": "ayah",
+     "at": "rumah_meja3",
+     "do": [
+      "sit",
+      "lookdown"
+     ],
+     "mood": "sad",
+     "face": 0
+    },
+    {
+     "id": "adam",
+     "at": "rumah_tengah",
+     "off": [
+      2.2,
+      -2.6
+     ],
+     "face": "ayah",
+     "do": [
+      "phone"
+     ],
+     "mood": "worried"
+    }
+   ]
+  },
+  "s7": {
+   "look": "indoor_night",
+   "cams": [
+    {
+     "type": "cu",
+     "who": "adam"
+    },
+    {
+     "type": "cu",
+     "who": "ayah"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ayah",
+     "at": "rumah_meja3",
+     "do": [
+      "sit"
+     ],
+     "mood": "calm",
+     "face": "adam",
+     "then": {
+      "at": 0.6,
+      "do": [
+       "sit",
+       "open"
+      ],
+      "mood": "happy",
+      "face": "adam"
+     }
+    },
+    {
+     "id": "adam",
+     "at": "rumah_tengah",
+     "off": [
+      2.6,
+      -2.6
+     ],
+     "face": "ayah",
+     "mood": "worried"
+    }
+   ]
+  },
+  "s8": {
+   "look": "golden",
+   "cam": {
+    "type": "two",
+    "a": "ayah",
+    "b": "adam",
+    "move": "orbit"
+   },
+   "actors": [
+    {
+     "id": "ayah",
+     "at": "rumah3_laman",
+     "off": [
+      -1.6,
+      0
+     ],
+     "face": "adam",
+     "do": [
+      "laugh"
+     ],
+     "mood": "happy"
+    },
+    {
+     "id": "adam",
+     "at": "rumah3_laman",
+     "off": [
+      -0.5,
+      0
+     ],
+     "face": "ayah",
+     "do": [
+      "laugh"
+     ],
+     "mood": "happy"
+    }
+   ]
+  },
+  "s9": {
+   "look": "golden",
+   "cams": [
+    {
+     "type": "group",
+     "who": [
+      "ayah",
+      "adam",
+      "mak"
+     ]
+    },
+    {
+     "type": "cu",
+     "who": "mak",
+     "side": -1
+    }
+   ],
+   "actors": [
+    {
+     "id": "ayah",
+     "at": "rumah3_laman",
+     "off": [
+      -1.4,
+      0
+     ],
+     "face": "adam",
+     "do": [
+      "hug"
+     ],
+     "mood": "happy"
+    },
+    {
+     "id": "adam",
+     "at": "rumah3_laman",
+     "off": [
+      -0.75,
+      0
+     ],
+     "face": "ayah",
+     "do": [
+      "hug"
+     ],
+     "mood": "happy"
+    },
+    {
+     "id": "mak",
+     "at": "rumah3_laman",
+     "off": [
+      0.4,
+      0.15
+     ],
+     "face": "adam",
+     "mood": "happy"
+    }
+   ]
+  }
+ }
+}
