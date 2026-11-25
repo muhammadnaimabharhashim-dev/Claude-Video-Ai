@@ -1,0 +1,24 @@
+{
+  "file": "Video_AzZumar_39-53",
+  "header": "SURAH AZ-ZUMAR · 39:53",
+  "scenes": [
+    {"bg": "dark", "text": "Kau rasa dosa kau dah terlalu *banyak?*",
+     "figure": {"pose": "stand", "to": "tunduk", "at": 1.6}, "props": [{"type": "stones", "n": 6, "mode": "grow"}]},
+    {"bg": "cream", "text": "Malu nak solat. Malu nak *berdoa.*",
+     "figure": {"pose": "tunduk", "x": -170}, "props": [{"type": "mat", "x": 60}]},
+    {"bg": "dark", "text": "Kau fikir, pintu tu dah lama *tertutup.*",
+     "figure": {"pose": "tunduk", "x": -110}, "props": [{"type": "door", "x": 80, "mode": "close", "at": 1.6}]},
+    {"bg": "dark", "small": true, "text": "Tapi dengar apa Allah firman dalam Surah Az-Zumar.",
+     "quote": "Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampunkan dosa-dosa *semuanya.*",
+     "figure": {"pose": "tunduk", "to": "stand", "at": 5.5}, "props": [{"type": "stones", "n": 6, "mode": "vanish", "at": 4.0}]},
+    {"bg": "cream", "text": "Bukan sebahagian. *Semuanya.*",
+     "figure": {"pose": "stand"}, "props": [{"type": "heart", "x": -40, "h": 170}]},
+    {"bg": "dark", "text": "Pintu taubat tu masih *terbuka.*",
+     "figure": {"walk": {"from": -260, "to": -90, "dur": 2.0}}, "props": [{"type": "door", "x": 80, "mode": "open", "at": 0.6}]},
+    {"bg": "cream", "text": "Selagi nyawa belum sampai ke *halkum.*",
+     "props": [{"type": "hourglass", "x": 0}]},
+    {"bg": "dark", "text": "Jadi pulanglah. Allah lebih gembira bila kau *kembali.*",
+     "figure": {"pose": "sujud", "x": -40}, "props": [{"type": "mat", "x": 0, "glow": 1}]},
+    {"bg": "cream", "end": "Jangan berputus asa dari rahmat *Allah.*"}
+  ]
+}

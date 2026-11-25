@@ -1,0 +1,26 @@
+{
+  "file": "Video_AdDuha_93-3",
+  "header": "SURAH AD-DUHA · 93:3",
+  "scenes": [
+    {"bg": "dark", "text": "Kau rasa semua benda tak *menjadi?*",
+     "figure": {"pose": "stand", "to": "tunduk", "at": 1.4}, "props": [{"type": "rain", "x": -110, "h": 430}]},
+    {"bg": "cream", "text": "Kerja penat. Duit tak *cukup.*",
+     "figure": {"pose": "sit", "x": -150}, "props": [{"type": "coins", "n": 1, "x": 70}]},
+    {"bg": "dark", "text": "Doa pun macam tak *berjawab.*",
+     "figure": {"pose": "doa", "x": -90}, "props": [{"type": "moon", "x": 200, "h": 430}]},
+    {"bg": "dark", "text": "Sampai kau terfikir, Allah dah *lupakan* aku ke?",
+     "figure": {"pose": "tunduk", "x": -40}, "front": [{"type": "tear", "x": -40}]},
+    {"bg": "dark", "small": true, "text": "Tapi dengar apa Allah firman dalam Surah Ad-Duha.",
+     "quote": "Tuhanmu tidak meninggalkanmu dan tidak (pula) *membencimu.*",
+     "figure": {"pose": "tunduk", "to": "stand", "at": 4.2, "x": -60}, "props": [{"type": "light", "x": -60, "h": 150, "r": 260}]},
+    {"bg": "cream", "text": "Dia nampak setiap air mata *kau.*",
+     "figure": {"pose": "stand", "x": -90}, "props": [{"type": "heart", "x": 40, "h": 180}]},
+    {"bg": "dark", "text": "Yang susah tu ujian. Bukan tanda Dia *benci.*",
+     "figure": {"walk": {"from": -280, "to": -110, "dur": 2.0}}, "props": [{"type": "stairs", "x": -40, "n": 5}]},
+    {"bg": "cream", "text": "Sabar sikit lagi. Pagi tetap akan *datang.*",
+     "figure": {"pose": "stand", "x": -150}, "props": [{"type": "sun", "x": 170, "h": 380}]},
+    {"bg": "dark", "text": "Bangun. Ambil wuduk. Mengadu pada *Dia.*",
+     "figure": {"pose": "sujud", "x": -40}, "props": [{"type": "mat", "x": 0, "glow": 1}]},
+    {"bg": "cream", "end": "Allah tak pernah *tinggalkan* kau."}
+  ]
+}
